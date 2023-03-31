@@ -11,3 +11,7 @@ http://learning.eng.cam.ac.uk/pub/Public/Turner/Teaching/student-teacher-demo.pd
 Normalization:
 
 https://www.javaguicodexample.com/normalizationexerciseanswer.pdf
+
+
+Interpreter 👍 
+http://sqlfiddle.com/#!4/886f10
